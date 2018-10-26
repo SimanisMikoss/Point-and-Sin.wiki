@@ -1,0 +1,1 @@
+Mouse click by player on enemy is detected via DetectPlayerInteraction.cs
