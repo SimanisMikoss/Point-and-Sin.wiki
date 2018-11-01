@@ -1,1 +1,5 @@
-Mouse click by player on enemy is detected via DetectPlayerInteraction.cs
+### Mouse click
+Detected by DetectPlayerInteraction.cs
+
+### Mouse hover
+Detected by DetectPlayerInteraction.cs
