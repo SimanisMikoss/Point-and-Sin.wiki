@@ -5,6 +5,8 @@ When enemy receives fatal damage, EnemyController.Die() function is called which
 * Regular enemies (succubi) - roll chance to drop a regular item
 * Minibosses (lesser skull clerics) - roll a chance to drop a unique item. If the roll fails, a roll for a regular item is made.
 
-### Unique Items
+### Drop chance
+
+Drop chances are stored in PlayerData.cs
 
 Special (unique) items can only drop in brutal mode from the Skull minibosses
