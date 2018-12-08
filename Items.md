@@ -1,3 +1,7 @@
+## Stats
+Possible item names, stats are stored in ItemGenerator.cs.
+When a new item is created, these properties are then stored in Item class.
+
 ## Dropping
 
 When enemy receives fatal damage, EnemyController.Die() function is called which in turn calls the method that handles item dropping. The method called depends on the enemy type.
