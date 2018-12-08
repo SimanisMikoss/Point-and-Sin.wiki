@@ -1,4 +1,4 @@
-## Stats
+## Properties
 Possible item names, stats are stored in ItemGenerator.cs.
 When a new item is created, these properties are then stored in Item class.
 
