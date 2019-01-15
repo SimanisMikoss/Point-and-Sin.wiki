@@ -1,1 +1,1 @@
-![We rocking hard with our air guitar.... ](https://img.itch.zone/aW1nLzE0Mjk3NzUucG5n/original/GjXx7Q.png)
+![.... ](https://img.itch.zone/aW1nLzE3MDM1NDUucG5n/original/DWp8Mq.png)
