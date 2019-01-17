@@ -1,6 +1,7 @@
 ## Scripts
 * Current state - PlayerControl.cs
 * Movement functionality - PlayerMovement.cs
+* Limiting jerky movement at the edges of the level - PlayerLegsCollider.cs
 
 ## Controls
 * **Move command** - left click/left click & hold -> move to target position.
