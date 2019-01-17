@@ -1,7 +1,10 @@
 ## Scripts
 * Current state - PlayerControl.cs
 * Movement functionality - PlayerMovement.cs
-* Limiting jerky movement at the edges of the level - PlayerLegsCollider.cs
+
+## Constricting player movement
+Player movement is constricted to boundaries of the level with 2d colliders.
+To avoid jittery movement, OnCollisionEnter2D() method is called in PlayerMovement.cs
 
 ## Controls
 * **Move command** - left click/left click & hold -> move to target position.
