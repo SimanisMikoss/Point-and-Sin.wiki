@@ -15,5 +15,4 @@ Drop chances of common and unique items are stored in PlayerData.cs.
 If it is known that a unique item will drop, the specific unique is rolled based on the drop chances in UniqueItemProperties.cs
 
 Special (unique) items can only drop in brutal mode from the Skull minibosses
-
-![](https://imgur.com/a/VnUpCjR)
+![Imgur](https://i.imgur.com/5WHyZ0D.png)
