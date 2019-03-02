@@ -3,9 +3,7 @@
 * Movement functionality - PlayerMovement.cs
 
 ## Ignoring movement command
-### When moving outside level boundaries
-Player movement is constricted to boundaries of the level with 2d colliders.
-To avoid jittery movement, OnCollisionEnter2D() method is called in PlayerMovement.cs
+
 ### When clicking on UI
  `EventSystem.current.IsPointerOverGameObject()`
 
